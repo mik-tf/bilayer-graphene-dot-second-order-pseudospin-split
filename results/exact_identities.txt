@@ -1,0 +1,8 @@
+=== [1] Exact Rational Hankel Primitive Identities ===
+PASS: Exact rational Hankel primitives verified across inner and outer sample grids.
+
+=== [2] Exact Rational 2x2 Free Resolvent (H_0(p) - E)^(-1) ===
+PASS: Exact rational 2x2 resolvent identity M * M^(-1) = I_2 verified.
+
+=== [3] Exact Rational Schur-Complement Splitting Algebra ===
+PASS: Exact rational Schur-complement constant (T/M_2)/(D M_2/8) = 8T/(D M_2^2) verified.

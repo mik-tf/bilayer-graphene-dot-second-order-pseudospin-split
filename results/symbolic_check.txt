@@ -1,0 +1,10 @@
+=== [1] Symbolic Hankel Kernel Identity K_3 from K_1 ===
+PASS outer (0 < s < r): I_outer = s*(2*r**2 - s**2)/8, K3 = s*(r - s)*(r + s)/(2*r**3)
+PASS inner (0 < r <= s): I_inner = r**4/(8*s), K3 = 0
+
+=== [2] Symbolic 2x2 Free Resolvent Identity (H_0(p) - E)^(-1) ===
+PASS: (H_0(p) - E)^(-1) = [[D+E, p^2], [p^2, E-D]] / (p^4 + D^2 - E^2)
+At E = D - eps: resolvent denominator = 2*D*eps - eps**2 + p**4
+
+=== [3] Symbolic Schur-Complement Splitting Algebra ===
+PASS: v*(L_+ - L_-)/v^2 = (d_m - d_p)/a, and (T/M_2)/(D*M_2/8) = 8*T/(D*M_2**2)

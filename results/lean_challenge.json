@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "challenge": "lean/Challenge.lean",
+  "sha256": "1f50c9bdd81bd866798546535bbf79de821c43764593ac7e5c136cdcc07cf139",
+  "lines": 68,
+  "theorems": [
+    "BilayerDot.hankel31_inner",
+    "BilayerDot.hankel31_outer",
+    "BilayerDot.weighted_split_pos",
+    "BilayerDot.doublet_second_order",
+    "BilayerDot.uniform_compression"
+  ],
+  "modules": [
+    "BilayerDot"
+  ],
+  "axioms": {
+    "BilayerDot.hankel31_inner": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BilayerDot.hankel31_outer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BilayerDot.weighted_split_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BilayerDot.doublet_second_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "BilayerDot.uniform_compression": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "errors": []
+}

@@ -1,0 +1,12 @@
+⚠ [18250/18254] Built BilayerDot.Core (10s)
+warning: BilayerDot/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [18251/18254] Ran BilayerDot.Core:irArts
+warning: BilayerDot/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [18252/18254] Built BilayerDot (6.3s)
+Build completed successfully (18254 jobs).
+'BilayerDot.hankel31_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BilayerDot.hankel31_outer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BilayerDot.weighted_split_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BilayerDot.doublet_second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BilayerDot.uniform_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+leanchecker BilayerDot.Core: PASS

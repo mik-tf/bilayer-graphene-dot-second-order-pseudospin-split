@@ -1,0 +1,47 @@
+=== [1] Pure-NumPy Bessel J_m Cross-Check vs mpmath (dps=50) ===
+PASS: Bessel J_m across m in [-4..4], x in [1e-10..60]: max_abs_err = 1.422e-16
+
+=== [2] Hankel Kernels K1, K3, 50-Digit Moments & Splitting Constant ===
+PASS: 50-digit quadrature verifies K3 = (4/r^3) int_0^r t^2 K1 dt - K1 and 0 <= K3 < K1.
+  Hankel check (r=1.5, s=0.7): K1 num=0.233309 (ex=0.233333) | K3 num=0.182543 (ex=0.182519)
+  Hankel check (r=0.7, s=1.5): K1 num=0.233309 (ex=0.233333) | K3 num=0.000024 (ex=0.000000)
+  Hankel check (r=2.0, s=2.0): K1 num=0.498406 (ex=0.500000) | K3 num=0.001594 (ex=0.000000)
+PASS: Pointwise grid check 0 <= K3 < K1 on 120x120 grid, min(K1 - K3) = 7.812500e-09
+Moments (sech^2 r): M0=0.6931471805599453 (ln 2), M2=1.352314016054544 (9/8 zeta(3)), M4=7.29089827835182
+  sech^2(r) : M0=0.6931471806, M2=1.3523140161, T=0.0350266666, 8T/(D*M2^2)|_(D=1) = 0.15322643
+  exp(-r^2) : M0=0.5000000000, M2=0.5000000000, T=0.0085596114, 8T/(D*M2^2)|_(D=1) = 0.27390757
+
+=== [3] Three-State Weak-Coupling Count & Leading Rates (D = 1.0, sech^2 r) ===
+Channel m = 0 (algebraic): v_1(eps) * pi*M0 / (4*sqrt(c*eps)) -> 1
+  eps=1e-04: v1=0.013533426, pred=0.012988819, v1/pred=1.041929, v2=4.58211
+  eps=1e-06: v1=0.001306811, pred=0.001298882, v1/pred=1.006104, v2=4.11734
+  eps=1e-08: v1=0.000129993, pred=0.000129888, v1/pred=1.000810, v2=4.01554
+  eps=1e-10: v1=0.000012990, pred=0.000012989, v1/pred=1.000101, v2=3.99670
+
+Doublet m = -1 vs m = +1 (common leading rate 8/(D*M2), v_2 > 2):
+  eps=1e-05: m=-1 v1*ln=7.203181 (v2=7.9383) | m=+1 v1*ln=7.283785 (v2=12.1800) | target=5.915786
+  eps=1e-07: m=-1 v1*ln=6.823236 (v2=7.4413) | m=+1 v1*ln=6.857305 (v2=11.6264) | target=5.915786
+  eps=1e-09: m=-1 v1*ln=6.611553 (v2=7.2037) | m=+1 v1*ln=6.629975 (v2=11.3517) | target=5.915786
+  eps=1e-11: m=-1 v1*ln=6.479103 (v2=7.0671) | m=+1 v1*ln=6.490580 (v2=11.1906) | target=5.915786
+
+Higher channels |m| >= 2 at eps = 1e-8 (including m = -2 with lower spinor order 0!):
+  m=-4 (upper |m|=4, lower |m+2|=2): v_1(1e-8) = 27.721382
+  m=-3 (upper |m|=3, lower |m+2|=1): v_1(1e-8) = 13.909954
+  m=-2 (upper |m|=2, lower |m+2|=0): v_1(1e-8) = 4.750340
+  m= 2 (upper |m|=2, lower |m+2|=4): v_1(1e-8) = 10.786816
+  m= 3 (upper |m|=3, lower |m+2|=5): v_1(1e-8) = 37.237554
+  m= 4 (upper |m|=4, lower |m+2|=6): v_1(1e-8) = 64.367512
+
+=== [4] Birman-Schwinger Log-Root Second-Order Splitting v*ln(eps_-/eps_+)/v^2 -> 8T/(D*M2^2) ===
+  v=0.80: eps(-1)=8.60463e-05, eps(+1)=7.48351e-05, v*L_-=7.488500, v*L_+=7.600178, ratio=0.174497 (limit=0.153226)
+  v=0.60: eps(-1)=6.59341e-06, eps(+1)=5.95444e-06, v*L_-=7.157664, v*L_+=7.218824, ratio=0.169889 (limit=0.153226)
+  v=0.45: eps(-1)=2.31274e-07, eps(+1)=2.14650e-07, v*L_-=6.875849, v*L_+=6.909416, ratio=0.165761 (limit=0.153226)
+  v=0.35: eps(-1)=5.21178e-09, eps(+1)=4.92300e-09, v*L_-=6.675321, v*L_+=6.695272, ratio=0.162867 (limit=0.153226)
+  v=0.30: eps(-1)=3.06259e-10, eps(+1)=2.91781e-10, v*L_-=6.571977, v*L_+=6.586505, ratio=0.161422 (limit=0.153226)
+  v=0.25: eps(-1)=5.83457e-12, eps(+1)=5.60580e-12, v*L_-=6.466805, v*L_+=6.476805, ratio=0.159995 (limit=0.153226)
+  v=0.20: eps(-1)=1.54758e-14, eps(+1)=1.49927e-14, v*L_-=6.359899, v*L_+=6.366243, ratio=0.158591 (limit=0.153226)
+
+Gaussian U(r)=exp(-r^2), D=1, v=1.15: L_-=13.98596, L_+=14.31679, ratio=0.287677 vs asymp limit=0.273908
+D-scaling check (sech^2 r, D=0.5, v=0.70): L_-=18.19770, L_+=18.42664, ratio=0.327057 vs asymp limit=0.306453
+
+ALL VERIFICATION CHECKS PASSED

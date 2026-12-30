@@ -1,0 +1,31 @@
+{
+  "title": "Signed Second-Order Pseudospin Logarithmic Splitting in a 2D Biased Bilayer Graphene Quantum Dot",
+  "version": "1.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mik-tf/bilayer-graphene-dot-second-order-pseudospin-split",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "description": "<p>We analyze weak-coupling gap bound states of the two-dimensional chiral biased bilayer graphene Hamiltonian H(v) = sigma_x(partial_x^2 - partial_y^2) + 2 sigma_y partial_x partial_y + D sigma_z - v U(r) I on L^2(R^2; C^2) for bias D &gt; 0 and any nonzero bounded decaying radial potential U &gt;= 0 with finite moments M_j = int_0^inf r^(j+1) U(r) dr. For every D &gt; 0 and all sufficiently small v &gt; 0, gap eigenvalues exist solely near +D (eps_m = D - E_m &gt; 0) and only in the three angular channels m in {-1, 0, +1} (each simple), while all |m| &gt;= 2 (including m = -2 despite lower spinor order 0) have positive thresholds v_c(m) &gt; 0. As v -&gt; 0+, sqrt(eps_0)/v -&gt; pi M_0/(4 sqrt(c)) (c = 1/(2D)), while the doublet m = +/-1 shares the identical leading logarithmic rate v ln(1/eps_+/-1) -&gt; 8/(D M_2) and splits at second order via Schur complementation of the Birman-Schwinger operator: v ln(eps_-/eps_+) = (8 T / (D M_2^2)) v^2 + o(v^2) with T = int_0^inf r U(r)(F_1(r)^2 - F_3(r)^2) dr &gt; 0, proving m = -1 binds strictly deeper than m = +1 unconditionally. Core Hankel integral identities, weighted positivity, second-order splitting, and uniform compression are formalized in Lean 4 and checked numerically.</p>",
+  "creators": [
+    {
+      "name": "Perreault, Michaël",
+      "orcid": "0009-0003-0017-7658",
+      "affiliation": "Independent researcher"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "bilayer graphene",
+    "quantum dot",
+    "Birman-Schwinger principle",
+    "pseudospin splitting",
+    "Hankel resolvent",
+    "weak-coupling bound states"
+  ],
+  "language": "eng"
+}
