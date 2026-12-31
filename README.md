@@ -2,7 +2,9 @@
 
 Michaël Perreault, ORCID [0009-0003-0017-7658](https://orcid.org/0009-0003-0017-7658), Independent researcher.
 
-Version 1.0, 2026-12-30. (DOI to be added)
+Version 1.0.1, 2026-12-31. (DOI: [10.5281/zenodo.25840087](https://doi.org/10.5281/zenodo.25840087))
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25840087.svg)](https://doi.org/10.5281/zenodo.25840087)
 
 For the two-dimensional chiral biased bilayer graphene quantum dot $H(v) = \sigma_x(\partial_x^2 - \partial_y^2) + 2\sigma_y\partial_x\partial_y + D\sigma_z - v U(r) I_2$ ($D > 0$, single valley and spin, nonzero bounded nonnegative radial $U \ge 0$ satisfying $\int_0^\infty (1 + r^6) U(r) r\,dr < \infty$), the research paper establishes the weak-coupling three-state count near $+D$, the common leading logarithmic rate for $m = \pm 1$, and the unconditional signed second-order pseudospin splitting showing that $m = -1$ binds strictly deeper than $m = +1$.
 
@@ -44,7 +46,7 @@ The Lean 4 development builds with zero `sorry` and standard axioms only, formal
 
 ## Cite as
 
-Michaël Perreault, *Signed Second-Order Pseudospin Logarithmic Splitting in a 2D Biased Bilayer Graphene Quantum Dot*, research paper, version 1.0, 2026. See `CITATION.cff`.
+Michaël Perreault, *Signed Second-Order Pseudospin Logarithmic Splitting in a 2D Biased Bilayer Graphene Quantum Dot*, research paper, version 1.0.1, 2026. See `CITATION.cff`.
 
 ## Licenses
 

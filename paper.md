@@ -2,7 +2,7 @@
 title: "Signed Second-Order Pseudospin Logarithmic Splitting in a 2D Biased Bilayer Graphene Quantum Dot"
 author: "Michaël Perreault"
 description: "We prove an exact three-state weak-coupling count near +D, a common leading logarithmic rate 8/(D M_2) for m = +-1, and an unconditional signed second-order pseudospin splitting v ln(eps_-/eps_+) = (8 T/(D M_2^2)) v^2 + o(v^2) (T strictly positive via off-diagonal Hankel kernels K_3 below K_1) for a 2D biased bilayer graphene quantum dot."
-date: "2026-12-30"
+date: "2026-12-31"
 format: "article"
 toc: false
 mainfont: "Latin Modern Roman"
@@ -34,7 +34,7 @@ Michaël Perreault, ORCID 0009-0003-0017-7658, Independent researcher.
 
 **MSC 2020.** 81Q10, 35P15, 35J47, 47A75.
 
-*Version 1.0, 2026-12-30. Preprint. CC BY 4.0.*
+*Version 1.0.1, 2026-12-31. DOI: [10.5281/zenodo.25840087](https://doi.org/10.5281/zenodo.25840087). Preprint. CC BY 4.0.*
 
 # Introduction {#sec.intro}
 
@@ -435,7 +435,7 @@ These results are scoped strictly to the two-band chiral effective Hamiltonian (
 
 # Code and data {#sec.code}
 
-The code and data are archived at https://github.com/mik-tf/bilayer-graphene-dot-second-order-pseudospin-split; the archived DOI is added in version 1.0.1.
+The code and data are archived at https://github.com/mik-tf/bilayer-graphene-dot-second-order-pseudospin-split (DOI: 10.5281/zenodo.25840087).
 
 Verification uses pure NumPy and `mpmath` with zero SciPy dependency (`code/verify_bilayer_dot.py`, generating `results/verify_bilayer_dot.txt`), SymPy for symbolic kernel and resolvent checks (`code/symbolic_check.py`), `matplotlib` for figure generation (`code/make_figures.py`), and Lean 4 v4.36.0 with Mathlib (`lean/BilayerDot/Core.lean`, `lean/Challenge.lean`, `lean/AxiomsCheck.lean`), verified via `lake build`, `lake env lean AxiomsCheck.lean` (confirming standard axioms `[propext, Classical.choice, Quot.sound]` only), `ulimit -s unlimited && lake env leanchecker BilayerDot.Core`, and `lean-challenge-check`. All commands can be replayed via `Makefile` (`make check`, `make symbolic`, `make figures`, `make pdf`, `make lean`, `make verify-sums`).
 
